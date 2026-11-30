@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi there 👋 I'm a Python Backend Developer
+I specialize in building asynchronous Telegram bots, relational database architectures, and backend automation tools. I enjoy turning business and field tasks into reliable, self-hosted production products.
+🔒 Note on Repositories: My commercial and production repositories are currently private — I’m happy to grant read access right away upon request!
 
-<!--
-**hydrodrill/hydrodrill** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠 Tech Stack
 
-Here are some ideas to get you started:
+Languages & Frameworks: Python 3, aiogram 3 (async, routers, FSM), Streamlit
+Databases & ORM: PostgreSQL, SQLite, SQLAlchemy ORM
+Infrastructure & Tools: Linux (Raspberry Pi 24/7 self-hosting), Git, REST APIs, Payment Acquiring, Regex, CSV/ETL pipelines, bcrypt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Production Projects
+
+* Crown4Bot — E-Commerce Telegram Bot | Live Bot: @crown4bot (https://t.me/)
+Commercial Telegram bot for drilling equipment sales. Features online acquiring payment processing, smart cart duplicate detection, an admin CRUD panel, and .csv reporting exports. Self-hosted on Raspberry Pi (Linux).
+
+* MGeoBot — Geological Maps Search Bot | Live Bot: @mgeobot (https://t.me/)
+Production Telegram bot serving 260+ unique users continuously since May 2022. Includes a regex-based ETL pipeline for parsing .pdf/.docx registries and a database migration from SQLite to PostgreSQL (ILIKE Cyrillic search).
+
+* Crown Shop — Web Storefront (MVP)
+Multi-page web interface built with Streamlit, PostgreSQL, and SQLAlchemy, featuring user authentication (bcrypt salted password hashing) and 30-day cookie sessions.
+
+📫 Get in Touch
+Telegram: @hydrodrill
+Email: hydrodrill@proton.me
