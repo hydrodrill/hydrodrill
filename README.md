@@ -10,7 +10,7 @@ Infrastructure & Tools: Linux (Raspberry Pi 24/7 self-hosting), Git, REST APIs, 
 
 ### 🚀 Production Projects
 
-* Crown4Bot — E-Commerce Telegram Bot | Live Bot: tg://resolve?domain=crown4bot 
+* Crown4Bot — E-Commerce Telegram Bot | Live Bot: https://tg://resolve?domain=crown4bot 
 Commercial Telegram bot for drilling equipment sales. Features online acquiring payment processing, smart cart duplicate detection, an admin CRUD panel, and .csv reporting exports. Self-hosted on Raspberry Pi (Linux).
 
 * MGeoBot — Geological Maps Search Bot | Live Bot: tg://resolve?domain=mgeobot
